@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5121519794731720937}
   - component: {fileID: 7662333286865025044}
   - component: {fileID: 5704735777336307986}
+  - component: {fileID: -6732053316921832738}
   m_Layer: 0
   m_Name: meat
   m_TagString: Untagged
@@ -140,3 +141,15 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-6732053316921832738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4545154613868189483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13f5cbf6f57af9446a1878ec935f2fe3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngridientTaker
