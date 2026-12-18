@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 5121519794731720937}
   - component: {fileID: 7662333286865025044}
   - component: {fileID: 5704735777336307986}
-  - component: {fileID: -6732053316921832738}
-  m_Layer: 0
+  - component: {fileID: -3730740242987478285}
+  m_Layer: 3
   m_Name: meat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &-6732053316921832738
+--- !u!114 &-3730740242987478285
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,6 +150,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 4545154613868189483}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13f5cbf6f57af9446a1878ec935f2fe3, type: 3}
+  m_Script: {fileID: 11500000, guid: 837231bf94b531d4a8b2cb05a1e5fb41, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngridientTaker
+  m_EditorClassIdentifier: Assembly-CSharp::Ingredient
+  _bottomAttachLocal: {x: 0, y: -0.77, z: 0}
+  _topAttachLocal: {x: 0, y: 0.66, z: 0}
+  _magnetRadius: 0.6
+  _snapDistance: 1.6
+  _magnetSpeed: 10.92
+  _alignRotationSpeed: 5
+  _ingredientLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  _breakForce: 800
+  _breakTorque: 800

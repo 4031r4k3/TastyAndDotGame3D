@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 5100334180411519509}
   - component: {fileID: 254055152445847655}
   - component: {fileID: 3178912996329647499}
-  - component: {fileID: -4701251659262907651}
-  m_Layer: 0
+  - component: {fileID: -8269683240700374514}
+  m_Layer: 3
   m_Name: bulka
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &-4701251659262907651
+--- !u!114 &-8269683240700374514
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,6 +150,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 6443579507007226994}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13f5cbf6f57af9446a1878ec935f2fe3, type: 3}
+  m_Script: {fileID: 11500000, guid: 837231bf94b531d4a8b2cb05a1e5fb41, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngridientTaker
+  m_EditorClassIdentifier: Assembly-CSharp::Ingredient
+  _bottomAttachLocal: {x: 0, y: -1.01, z: 0}
+  _topAttachLocal: {x: 0, y: 1.01, z: 0}
+  _magnetRadius: 0.68
+  _snapDistance: 2.55
+  _magnetSpeed: 6.48
+  _alignRotationSpeed: 5.16
+  _ingredientLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  _breakForce: 800
+  _breakTorque: 800

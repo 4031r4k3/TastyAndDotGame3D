@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 1210147726812259658}
   - component: {fileID: 3200631249597075327}
   - component: {fileID: 4308242201260908338}
-  - component: {fileID: 4057418727944648572}
-  m_Layer: 0
+  - component: {fileID: -6272664830522562489}
+  m_Layer: 3
   m_Name: boxForBurger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &4057418727944648572
+--- !u!114 &-6272664830522562489
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,6 +150,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 4579299957470584142}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13f5cbf6f57af9446a1878ec935f2fe3, type: 3}
+  m_Script: {fileID: 11500000, guid: 837231bf94b531d4a8b2cb05a1e5fb41, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngridientTaker
+  m_EditorClassIdentifier: Assembly-CSharp::Ingredient
+  _bottomAttachLocal: {x: 0, y: -0.5, z: 0}
+  _topAttachLocal: {x: 0, y: 0.5, z: 0}
+  _magnetRadius: 0.4
+  _snapDistance: 0.12
+  _magnetSpeed: 6
+  _alignRotationSpeed: 5
+  _ingredientLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  _breakForce: 800
+  _breakTorque: 800

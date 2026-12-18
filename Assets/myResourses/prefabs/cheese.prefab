@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 185508862326882845}
   - component: {fileID: 271284407440857916}
   - component: {fileID: 2949334023521116673}
-  - component: {fileID: 8674338052618930866}
-  m_Layer: 0
+  - component: {fileID: 3072138894146004427}
+  m_Layer: 3
   m_Name: cheese
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &8674338052618930866
+--- !u!114 &3072138894146004427
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,6 +150,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 8238036877801139344}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13f5cbf6f57af9446a1878ec935f2fe3, type: 3}
+  m_Script: {fileID: 11500000, guid: 837231bf94b531d4a8b2cb05a1e5fb41, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngridientTaker
+  m_EditorClassIdentifier: Assembly-CSharp::Ingredient
+  _bottomAttachLocal: {x: 0, y: -0.53, z: 0}
+  _topAttachLocal: {x: 0, y: 0.51, z: 0}
+  _magnetRadius: 0.66
+  _snapDistance: 0.12
+  _magnetSpeed: 6
+  _alignRotationSpeed: 5
+  _ingredientLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  _breakForce: 800
+  _breakTorque: 800
